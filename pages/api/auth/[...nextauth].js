@@ -20,7 +20,7 @@ export const authOptions = {
           console.log("Attempting login with:", credentials.email);
 
           const response = await axios.post(
-            `${process.env.NEXT_PUBLIC_API_URL}/api/auth/login/`,
+            `https://doc-management-api-711f.onrender.com/api/auth/login/`,
             {
               email: credentials.email,
               password: credentials.password,
