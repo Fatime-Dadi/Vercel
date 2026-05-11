@@ -4,7 +4,7 @@ import { getSession } from "next-auth/react";
 export const apiSlice = createApi({
     reducerPath: "api",
     baseQuery: fetchBaseQuery({
-        baseUrl: `https://doc-management-api-711f.onrender.com/api`,
+        baseUrl: `${process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000"}/api`,
         prepareHeaders: async (headers) => {
             const session = await getSession();
             if (session?.user.token) {
